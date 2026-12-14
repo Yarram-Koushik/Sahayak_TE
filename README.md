@@ -1,6 +1,6 @@
 # Sahayak-TE (సహాయక్-TE) — Telugu & Tenglish Civic, Welfare & Scam-Defense Assistant
 
-**Adaption Dataset Challenge Submission** | **Team:** Koushik Yarram (`yerrambunny4@gmail.com`)  
+**Adaption Dataset Challenge Submission** | **Team (`LocalHost`):** Koushik Yarram (`yerrambunny4@gmail.com`)  
 **Demo Video:** [Watch 2-Minute Walkthrough on YouTube](https://youtu.be/juhSFBdG2YE) | **Repository:** [`Yarram-Koushik/Sahayak_TE`](https://github.com/Yarram-Koushik/Sahayak_TE)
 
 ## 1. Problem, Use Case & Target Users
