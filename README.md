@@ -1,6 +1,7 @@
 # Sahayak-TE (సహాయక్-TE) — Telugu & Tenglish Civic, Welfare & Scam-Defense Assistant
 
-**Adaption Dataset Challenge Submission** | **Team:** Koushik Yarram (`yerrambunny4@gmail.com`)
+**Adaption Dataset Challenge Submission** | **Team:** Koushik Yarram (`yerrambunny4@gmail.com`)  
+**Demo Video:** [Watch 2-Minute Walkthrough on YouTube](https://youtu.be/juhSFBdG2YE) | **Repository:** [`Yarram-Koushik/Sahayak_TE`](https://github.com/Yarram-Koushik/Sahayak_TE)
 
 ## 1. Problem, Use Case & Target Users
 Over 96 million Telugu speakers navigate banking, UPI payments, government welfare portals, and cyber-fraud emergencies every day—often typing **Romanized Tenglish** (*"naa upi nundi 8000 cut aindi em cheyali"*) under panic. General-purpose LLMs frequently:
