@@ -5,11 +5,39 @@ import { EvalLabView } from "./components/EvalLabView";
 import { CorpusView } from "./components/CorpusView";
 import { ErrorBanner, SkeletonCard } from "./utils/states";
 
+const TAB_ORDER = ["assistant", "evaluation", "corpus"];
+
 export default function App() {
   const [activeTab, setActiveTab] = useState("assistant");
   const [overview, setOverview] = useState(null);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState("");
+
+  useEffect(() => {
+    function handleGlobalKeyDown(e) {
+      if (e.ctrlKey || e.metaKey || e.altKey) return;
+      const target = e.target;
+      if (
+        target instanceof HTMLElement &&
+        (target.tagName === "INPUT" ||
+          target.tagName === "TEXTAREA" ||
+          target.tagName === "SELECT" ||
+          target.isContentEditable)
+      ) {
+        return;
+      }
+      if (e.key === "1") setActiveTab("assistant");
+      else if (e.key === "2") setActiveTab("evaluation");
+      else if (e.key === "3") setActiveTab("corpus");
+      else if (e.key === "[") {
+        setActiveTab((cur) => TAB_ORDER[(TAB_ORDER.indexOf(cur) - 1 + TAB_ORDER.length) % TAB_ORDER.length]);
+      } else if (e.key === "]") {
+        setActiveTab((cur) => TAB_ORDER[(TAB_ORDER.indexOf(cur) + 1) % TAB_ORDER.length]);
+      }
+    }
+    window.addEventListener("keydown", handleGlobalKeyDown);
+    return () => window.removeEventListener("keydown", handleGlobalKeyDown);
+  }, []);
 
   const loadOverview = useCallback(async () => {
     setLoading(true);
