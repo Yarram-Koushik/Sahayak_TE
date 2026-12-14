@@ -1,0 +1,13 @@
+.env
+.venv/
+frontend/node_modules/
+__pycache__/
+*.pyc
+.pytest_cache/
+Adaption_Account_Verification.pdf
+.DS_Store
+data/cache/
+models/*.zip
+models/*.safetensors
+models/*.bin
+

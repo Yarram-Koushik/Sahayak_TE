@@ -1,0 +1,11 @@
+adaption>=0.21.0
+huggingface_hub
+datasets
+python-dotenv
+pandas
+scikit-learn
+starlette
+uvicorn
+streamlit
+plotly
+pytest

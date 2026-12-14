@@ -1,0 +1,115 @@
+@import "tailwindcss";
+
+:root {
+  --bg-paper: #faf8f3;
+  --bg-surface: #ffffff;
+  --bg-muted: #f3efe6;
+  --bg-tint: #eae6dc;
+  --border-hairline: #dfd9cd;
+  --text-ink: #1b1c19;
+  --text-body: #333836;
+  --text-meta: #525856;
+  --accent-teal: #0e5a56;
+  --accent-teal-deep: #09423f;
+  --accent-teal-soft: #e8f2f0;
+  --status-pass: #0e5a56;
+  --status-pass-bg: #e8f2f0;
+  --status-fail: #9b1c1c;
+  --status-fail-bg: #fdf2f2;
+  --stone-neutral: #6b675e;
+  --stone-neutral-bg: #f1eee7;
+  --header-height: 64px;
+}
+
+@theme {
+  --font-sans: "Instrument Sans", "Noto Sans Telugu", system-ui, sans-serif;
+  --font-display: "Newsreader", "Noto Sans Telugu", Georgia, serif;
+  --font-telugu: "Noto Sans Telugu", "Instrument Sans", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+}
+
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--bg-paper);
+  color: var(--text-ink);
+  font-family: "Instrument Sans", "Noto Sans Telugu", system-ui, sans-serif;
+  font-size: 14px;
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* Telugu blocks: true weights 400 / 600 only (no faux bold), min 17px, line-height 1.8 */
+[lang="te"],
+.telugu-prose {
+  font-family: "Noto Sans Telugu", "Instrument Sans", system-ui, sans-serif;
+  font-size: 17px;
+  line-height: 1.8;
+  font-weight: 400;
+  font-synthesis-weight: none;
+}
+
+[lang="te"] strong,
+[lang="te"] b,
+.telugu-prose strong,
+.telugu-prose b {
+  font-weight: 600;
+}
+
+.telugu-citizen {
+  font-family: "Noto Sans Telugu", "Instrument Sans", system-ui, sans-serif;
+  font-size: 19px;
+  line-height: 1.8;
+  font-weight: 400;
+  font-synthesis-weight: none;
+}
+
+.telugu-citizen strong,
+.telugu-citizen b {
+  font-weight: 600;
+}
+
+.font-heading {
+  font-family: "Newsreader", "Noto Sans Telugu", Georgia, serif;
+  font-weight: 600;
+}
+
+.font-mono-num {
+  font-family: "IBM Plex Mono", ui-monospace, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Visible 2px teal focus ring for keyboard navigation */
+:where(button, a, input, textarea, select, [tabindex]):focus-visible {
+  outline: 2px solid var(--accent-teal);
+  outline-offset: 2px;
+}
+
+/* Respect reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Hairline scrollbar for scenarios rail */
+.rail-scroll::-webkit-scrollbar {
+  width: 6px;
+}
+.rail-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+.rail-scroll::-webkit-scrollbar-thumb {
+  background: #d8d2c5;
+  border-radius: 3px;
+}
